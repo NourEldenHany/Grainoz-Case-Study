@@ -85,7 +85,3 @@ The following items are **proposed and not implemented**. They describe potentia
 - Define and align any future online payment flow with checkout.
 
 See [future enhancements](docs/future-enhancements.md) for details.
-
-## Publication considerations
-
-Before publishing this case study, confirm that the employer or client approves use of the Grainoz name, business workflow descriptions, technology details, and any source excerpts. No credentials, connection strings, tokens, or customer data are included.
